@@ -26,8 +26,9 @@ function FormView({experienceData, setExperienceData, setIsEditing}) {
 function DisplayView({experienceData, setIsEditing}) {
     return (
         <div>
-            <p><strong>School:</strong> {experienceData.schoolName}</p>
-            <p><strong>Field of Study:</strong> {experienceData.fieldOfStudy}</p>
+            <p><strong>Company:</strong> {experienceData.companyName}</p>
+            <p><strong>Position:</strong> {experienceData.positionTitle}</p>
+            <p><strong>Main Responsibilities:</strong> {experienceData.mainResponsibilities}</p>
             <p><strong>Start Date:</strong> {experienceData.startDate}</p>
             <p><strong>End Date:</strong> {experienceData.endDate}</p>
             <button onClick={()=> {setIsEditing(true)}}>Edit</button>
